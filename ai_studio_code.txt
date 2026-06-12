@@ -1,0 +1,10 @@
+Rassoul_dev
+├── Page d'accueil publique
+├── Page d'inscription
+├── Page de connexion
+├── Tableau de bord utilisateur (protégé)
+├── Salles de classes (protégé)
+├── Exercices (protégé)
+├── Examens (protégé)
+├── Assistant IA (protégé)
+└── Page admin (protégé)
